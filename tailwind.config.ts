@@ -9,11 +9,24 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        bg: "var(--bg)",
+        "bg-2": "var(--bg-2)",
+        "bg-dark": "var(--bg-dark)",
+        green: "var(--green)",
+        "green-dark": "var(--green-dark)",
+        "green-light": "var(--green-light)",
+        orange: "var(--orange)",
+        text: "var(--text)",
+        "text-muted": "var(--text-muted)",
+        border: "var(--border)",
+      },
+      fontFamily: {
+        space: ["var(--font-space)", "'Space Grotesk'", "sans-serif"],
+        dm: ["var(--font-dm)", "'DM Sans'", "sans-serif"],
       },
     },
   },
   plugins: [],
 };
+
 export default config;
